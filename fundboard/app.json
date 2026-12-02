@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.2.5",
+    "version": "1.2.6",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 免费版上线：联网确认后全部功能开放，不降级、不弹到期提示。\n2. 市场窗口可按股票、基金/ETF、外盘分类筛选，基金、ETF、股票、外盘全都能翻到。\n3. 外盘补齐各国主要指数：道琼斯、纳斯达克、标普500、恒生、日经225、韩国KOSPI、德国DAX、英国富时、法国CAC 等，另含黄金、原油、布油、天然气、燃油、汽油。\n4. 顶栏品牌区与三大指数重新排版，标题不再压字。\n5. 其它窗口按钮去掉红色、文字加粗。",
-    "notesEn": "1. Free edition: once confirmed online, every feature stays available, no downgrade and no expiry prompt. 2. Market window filters by stock / fund-ETF / global, covering all of them. 3. Global quotes cover major indices plus gold, crude, Brent, gas. 4. Header and index layout rebuilt. 5. Dialog buttons restyled."
+    "notes": "1. 新增「我要留言」：托盘菜单里点一下就能把问题或建议发过来，发送时自动带上版本号和机器码，不用你手写环境信息。\n2. 检查更新更好用：启动后自动比对一次，有新版本在托盘提醒，菜单文字直接标成新版本号；不想装的版本可以跳过，下次不再打扰。\n3. 下载链接会自动探活，主站打不开时给出能直接打开的下载页，不让你停在死链接上。\n4. 授权状态更稳：换电脑、重装、系统时间被改动都不会误判到期，注册信息不再丢。",
+    "notesEn": "1. New Send Feedback entry in the tray menu: one click to report a problem or an idea, and the app attaches its version and machine code for you. 2. Update check improved: one comparison at startup, a tray notice for a new version, the version number shown in the menu, and a skip option so a release you do not want stops nagging. 3. Download links are probed first; if the main site is unreachable you get a page link that works instead of a dead URL. 4. Licensing is sturdier: a new PC, a reinstall or a shifted system clock no longer misjudges expiry, and registration data is kept."
   },
   "ad": {
     "enabled": "1",
