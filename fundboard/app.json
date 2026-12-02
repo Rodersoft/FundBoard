@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.2.6",
+    "version": "1.2.7",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 新增「我要留言」：托盘菜单里点一下就能把问题或建议发过来，发送时自动带上版本号和机器码，不用你手写环境信息。\n2. 检查更新更好用：启动后自动比对一次，有新版本在托盘提醒，菜单文字直接标成新版本号；不想装的版本可以跳过，下次不再打扰。\n3. 下载链接会自动探活，主站打不开时给出能直接打开的下载页，不让你停在死链接上。\n4. 授权状态更稳：换电脑、重装、系统时间被改动都不会误判到期，注册信息不再丢。",
-    "notesEn": "1. New Send Feedback entry in the tray menu: one click to report a problem or an idea, and the app attaches its version and machine code for you. 2. Update check improved: one comparison at startup, a tray notice for a new version, the version number shown in the menu, and a skip option so a release you do not want stops nagging. 3. Download links are probed first; if the main site is unreachable you get a page link that works instead of a dead URL. 4. Licensing is sturdier: a new PC, a reinstall or a shifted system clock no longer misjudges expiry, and registration data is kept."
+    "notes": "1. 刷新间隔改为 1–300 秒可调，默认 10 秒，刷新时行情数字就地变化，不再整屏闪一下。\n2. 数字统一换成无斜杠的 0，看盘更清爽。\n3. 顶部标题、三大指数、状态栏“覆盖 xx%”重新排版，数值不再被裁切。\n4. 设置窗新增“帮助”，一处直达立即注册、我要留言、检查更新；保存等按钮改为描边样式。\n5. 托盘菜单重新分组，小窗模式、置顶/自启/刷新间隔、关于/留言/检查更新各成一组。\n6. 只允许开一个基事清：重复启动会直接把已运行的窗口叫出来，托盘不再堆一串图标。",
+    "notesEn": "1. Refresh interval 1-300s, default 10s, values update in place without a full-screen flash. 2. Digits use a plain zero. 3. Header, indices and coverage text re-laid out, no clipping. 4. Settings gains a Help entry to register, feedback and update. 5. Tray menu regrouped. 6. Single instance: launching again brings the running window forward, no tray icon pile-up."
   },
   "ad": {
     "enabled": "1",
