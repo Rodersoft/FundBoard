@@ -5,8 +5,8 @@
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 行情数据本地留存：净值、日 K、基金与股票清单打开即有数，切页不再等；后台每天自动校验一次，校验不成功也继续用原有数据。\n2. 股票清单补齐到 5582 只，市场窗加载从十几秒缩到七八秒。\n3. 刷新按交易时段自动调整：A 股只在盘中刷，外盘按北京时间夜间刷，不看盘时自动降频，电脑更安静。\n4. 右键新增「清空列表」，一次清干净，误点有二次确认。\n5. 添加/编辑窗、设置窗、详情页按钮与文字重新排版，不再出现文字被裁切。",
-    "notesEn": "1. Quotes, daily K-lines and fund/stock lists are cached locally, so pages open instantly; a daily background check refreshes them and old data is kept if the check fails.\n2. Stock list filled to 5582 symbols; the market window loads in 7-8s instead of 13s.\n3. Refresh follows trading hours: A-shares only during sessions, overseas quotes at night in Beijing time.\n4. New Clear list command with a confirmation.\n5. Add/Edit, Settings and detail dialogs re-laid out, no clipped labels."
+    "notes": "1. 优化了数据读取慢的问题：净值、日 K、基金和股票清单都保存到本地，每次打开不用等，网络不好也能看到上一回的数据。\n2. 股票清单补齐到 5582 只，市场窗加载也跟着提速：冷门股、小盘股都查得到，打开从十几秒缩到七八秒。\n3. 刷新策略换了：A 股只在开市时刷，外盘按北京时间夜里刷，收盘后自动放慢，放后台几乎不占资源。\n4. 右键多了个「清空列表」：自选一次清干净，误点会再确认，不会手一抖全没了。\n5. 几个窗口重新排了版：添加、编辑、设置、详情里的按钮和文字不再挤成一团，也不再被裁掉。\n6. 底部广告条滚得慢了：一句话能完整读完，不再一眨眼就滑过去。\n7. 盘中估算曲线现在会存下来：15:05 之后再点详情直接读当天结果，不用重新算一遍。\n8. 还是单个 exe 绿色版：免安装、无需运行库、不要管理员权限，拷到 U 盘就能用。",
+    "notesEn": "1. Faster data loading: NAVs, daily K-lines and fund/stock lists are cached locally, so pages open instantly and keep working offline. 2. Stock list expanded to 5582 symbols; the market window opens in 7-8s instead of 13s. 3. Refresh follows trading hours: A-shares during sessions, overseas quotes at night in Beijing time. 4. New Clear list command with a confirmation. 5. Add/Edit, Settings and detail dialogs re-laid out, no clipped labels. 6. Ad bar scrolls slower. 7. Intraday estimate is cached after 15:05. 8. Still one portable exe, no installer, no runtime, no admin rights."
   },
   "ad": {
     "enabled": "1",
@@ -16,30 +16,25 @@
     "text": "基金净值、持仓盈亏，一屏看清。意见建议或软件问题，点底部状态栏或邮箱 rodersoft@163.com 联系。",
     "textEn": "",
     "url": "",
-    "bubble": "1",
-    "bubbleText": "",
+    "bubble": "0",
+    "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
     "bubbleTextEn": "",
     "showSeconds": "8",
     "intervalSeconds": "1800",
-    "popup": "1",
+    "popup": "0",
     "popupTrigger": "startup",
-    "popupTitle": "",
+    "popupTitle": "测试滑窗",
     "popupTitleEn": "",
-    "popupText": "",
+    "popupText": "测试滑窗：右下角弹出，15 秒后自己收起，点一下打开 popupUrl。",
     "popupTextEn": "",
-    "popupUrl": "",
+    "popupUrl": "https://jishiqing-fundboard.netlify.app/",
     "imageUrl": "",
     "popupSeconds": "15",
     "popupIntervalSeconds": "300",
-    "reg": "1",
-    "priceText": "",
-    "priceTextEn": "",
-    "contactText": "",
-    "contactTextEn": "",
-    "mid": "1",
-    "midText": "",
+    "mid": "0",
+    "midText": "测试卡片：点这张卡打开官网，换图填 midImgUrl。",
     "midTextEn": "",
-    "midUrl": "",
+    "midUrl": "https://jishiqing-fundboard.netlify.app/",
     "midImgUrl": "",
     "midFontSize": "",
     "midBonus": "1",
@@ -59,6 +54,11 @@
     "reportUrl": ""
   },
   "policy": {
-    "freeEnabled": true
+    "freeEnabled": "1",
+    "reg": "1",
+    "priceText": "",
+    "priceTextEn": "",
+    "contactText": "",
+    "contactTextEn": ""
   }
 }
