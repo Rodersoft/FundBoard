@@ -55,8 +55,8 @@
   },
   "policy": {
     "freeEnabled": "1",
-    "reg": "1",
-    "priceText": "显示促销 69元/年，399永久使用",
+    "reg": "0",
+    "priceText": "限时促销 69元/年，399永久使用",
     "priceTextEn": "",
     "contactText": "",
     "contactTextEn": ""
