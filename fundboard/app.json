@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.2.7",
+    "version": "1.2.9",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 刷新间隔改为 1–300 秒可调，默认 10 秒，刷新时行情数字就地变化，不再整屏闪一下。\n2. 数字统一换成无斜杠的 0，看盘更清爽。\n3. 顶部标题、三大指数、状态栏“覆盖 xx%”重新排版，数值不再被裁切。\n4. 设置窗新增“帮助”，一处直达立即注册、我要留言、检查更新；保存等按钮改为描边样式。\n5. 托盘菜单重新分组，小窗模式、置顶/自启/刷新间隔、关于/留言/检查更新各成一组。\n6. 只允许开一个基事清：重复启动会直接把已运行的窗口叫出来，托盘不再堆一串图标。",
-    "notesEn": "1. Refresh interval 1-300s, default 10s, values update in place without a full-screen flash. 2. Digits use a plain zero. 3. Header, indices and coverage text re-laid out, no clipping. 4. Settings gains a Help entry to register, feedback and update. 5. Tray menu regrouped. 6. Single instance: launching again brings the running window forward, no tray icon pile-up."
+    "notes": "1. 行情数据本地留存：净值、日 K、基金与股票清单打开即有数，切页不再等；后台每天自动校验一次，校验不成功也继续用原有数据。\n2. 股票清单补齐到 5582 只，市场窗加载从十几秒缩到七八秒。\n3. 刷新按交易时段自动调整：A 股只在盘中刷，外盘按北京时间夜间刷，不看盘时自动降频，电脑更安静。\n4. 右键新增「清空列表」，一次清干净，误点有二次确认。\n5. 添加/编辑窗、设置窗、详情页按钮与文字重新排版，不再出现文字被裁切。",
+    "notesEn": "1. Quotes, daily K-lines and fund/stock lists are cached locally, so pages open instantly; a daily background check refreshes them and old data is kept if the check fails.\n2. Stock list filled to 5582 symbols; the market window loads in 7-8s instead of 13s.\n3. Refresh follows trading hours: A-shares only during sessions, overseas quotes at night in Beijing time.\n4. New Clear list command with a confirmation.\n5. Add/Edit, Settings and detail dialogs re-laid out, no clipped labels."
   },
   "ad": {
     "enabled": "1",
