@@ -4,7 +4,7 @@
 
 Funds, stocks and overseas quotes in one table — NAV, change and position P/L at a glance. Single portable exe: no installer, no runtime, no admin rights.
 
-![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/fundboard/index_127.png)
+![基事清](fundboard/index_1.2.9.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
@@ -16,11 +16,13 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 **GitHub 备用：** [https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe](https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe)
 
-**GitCode 备用：** [https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe](https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe)
 
-**仓库：** [Gitee](https://gitee.com/Rodersoft/FundBoard) · [GitHub](https://github.com/Rodersoft/FundBoard) · [GitCode](https://gitcode.com/Rodersoft/FundBoard)
 
-当前版本：**1.2.7**
+**仓库：** [Gitee](https://gitee.com/Rodersoft/FundBoard) · [GitHub](https://github.com/Rodersoft/FundBoard)
+
+**官网 / Website：** [https://jishiqing-fundboard.netlify.app/](https://jishiqing-fundboard.netlify.app/)
+
+当前版本：**1.2.9**
 
 ## 功能
 
@@ -60,11 +62,9 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 **GitHub mirror:** [https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe](https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe)
 
-**GitCode mirror:** [https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe](https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe)
 
-**Repositories:** [Gitee](https://gitee.com/Rodersoft/FundBoard) · [GitHub](https://github.com/Rodersoft/FundBoard) · [GitCode](https://gitcode.com/Rodersoft/FundBoard)
 
-Current version: **1.2.7**
+Current version: **1.2.9**
 
 ## Features
 
