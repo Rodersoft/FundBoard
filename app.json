@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.3.3",
+    "version": "1.3.4",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 详情页的行情列表最后一行不再被窗口底边切掉，也不会只露出半行——不同机器字体撑大行高时按实际行高对齐。\n1. 窗口大小按屏幕自动适配：高分屏保持原样，1366×768 这类小屏第一次打开也不会撑出屏幕。\n2. 打开就有新版本提示，点「立即更新」一键升级，不用自己去仓库找安装包。\n3. 行情刷新只动数字，表格边框和整块界面不再跟着闪。\n4. 添加自选时，同一个代码既有股票又有基金会把两条都列出来，光标停在哪条按回车就加哪条。\n5. 详情页列表最后一行的数据不再被窗口底边切掉；首次打开只弹一份用户协议。\n6. 装机统计改为一台电脑只发一次：升级到新版本不再重复发送。",
-    "notesEn": "1. Detail list no longer clips its last row (aligned to real row height on any machine). 1. Window size adapts to the screen: unchanged on high-DPI, no longer overflows a 1366x768 display. 2. New-version prompt on launch with one-click update. 3. Refresh only repaints the numbers, no border flicker. 4. A code matching both a stock and a fund lists both; Enter adds the highlighted one. 5. Last row in the detail list is no longer clipped; only the EULA shows on first run. 6. Launch statistics now sent once per PC; upgrades no longer resend it."
+    "notes": "1. 从市场添加外盘指数（韩国KOSPI、日经225、道琼斯等）不再提示「代码要 6 位数字」，选完直接能保存；手输指数代码也会自动带出名称。\n2. 详情页的行情列表最后一行不再被窗口底边切掉，换到字体行高大的电脑上也不会只露半行。\n3. 窗口大小跟着屏幕走：高分屏保持原样，1366×768 这类小屏第一次打开也不会撑出屏幕。\n4. 打开就有新版本提示，点「立即更新」一键升级，不用自己去仓库找安装包。\n5. 添加自选时，同一个代码既有股票又有基金会把两条都列出来，光标停在哪条按回车就加哪条。\n6. 行情刷新只动数字，表格边框和整块界面不再跟着闪。\n7. 装机统计一台电脑只发一次，之后升级新版本不再重复发送。",
+    "notesEn": "1. Overseas indexes (KOSPI, Nikkei 225, Dow...) can be saved right after picking; no 6-digit code required, and typing an index code fills its name. 2. Detail list no longer clips its last row. 3. Window fits the screen. 4. Update prompt with one-click upgrade. 5. A code matching both a stock and a fund lists both. 6. Refresh repaints numbers only. 7. Launch statistics sent once per PC."
   },
   "ad": {
     "enabled": "1",
