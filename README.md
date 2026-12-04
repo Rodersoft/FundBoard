@@ -12,11 +12,9 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 ## 下载
 
-**Gitee直链：** [https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe](https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe)
+**Gitee 主站（推荐）：** [https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe](https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe)
 
 **GitHub 备用：** [https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe](https://github.com/Rodersoft/FundBoard/releases/latest/download/FundBoard.exe)
-
-**GitCode 备用：** [https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe](https://gitcode.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe)
 
 
 
