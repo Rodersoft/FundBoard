@@ -4,7 +4,7 @@
 
 Funds, stocks and overseas quotes in one table — NAV, change and position P/L at a glance. Single portable exe: no installer, no runtime, no admin rights.
 
-![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/index_1.2.9.png)
+![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/index_1.3.0.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
@@ -22,7 +22,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 **官网 / Website：** [https://jishiqing-fundboard.netlify.app/](https://jishiqing-fundboard.netlify.app/)
 
-当前版本：**1.2.9**
+当前版本：**1.3.0**
 
 ## 功能
 
@@ -64,7 +64,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 
 
-Current version: **1.2.9**
+Current version: **1.3.0**
 
 ## Features
 
