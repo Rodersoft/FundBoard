@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.3.4",
+    "version": "1.3.5",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 从市场添加外盘指数（韩国KOSPI、日经225、道琼斯等）不再提示「代码要 6 位数字」，选完直接能保存；手输指数代码也会自动带出名称。\n2. 详情页的行情列表最后一行不再被窗口底边切掉，换到字体行高大的电脑上也不会只露半行。\n3. 窗口大小跟着屏幕走：高分屏保持原样，1366×768 这类小屏第一次打开也不会撑出屏幕。\n4. 打开就有新版本提示，点「立即更新」一键升级，不用自己去仓库找安装包。\n5. 添加自选时，同一个代码既有股票又有基金会把两条都列出来，光标停在哪条按回车就加哪条。\n6. 行情刷新只动数字，表格边框和整块界面不再跟着闪。\n7. 装机统计一台电脑只发一次，之后升级新版本不再重复发送。",
-    "notesEn": "1. Overseas indexes (KOSPI, Nikkei 225, Dow...) can be saved right after picking; no 6-digit code required, and typing an index code fills its name. 2. Detail list no longer clips its last row. 3. Window fits the screen. 4. Update prompt with one-click upgrade. 5. A code matching both a stock and a fund lists both. 6. Refresh repaints numbers only. 7. Launch statistics sent once per PC."
+    "notes": "1. 自选列表右键新增「编辑列表」：上下拖动条目就能调顺序，勾选可一次删掉一条或多条。\n2. 右键里的「删除」「清空列表」取消，统一收进编辑列表，菜单更清爽。\n3. 有新版本时点「立即下载」直接下载安装包，不用再去仓库页找文件。\n4. 打开旧版本被提示升级时，确认后同样直接下载新版。\n5. 添加、编辑持仓窗口去掉大片空白，窗口更紧凑，小屏也不占地方。\n6. 留言与装机上报邮件带上设备哈希，问题定位更快。\n7. 编辑列表条目多时自动滚动，一条不剩会提醒至少留一条。",
+    "notesEn": "1. Edit list from the row menu: drag rows to reorder, tick to delete one or more. 2. The old Delete / Clear entries are gone. 3. Update dialog downloads the installer directly. 4. Blocked old builds offer a direct download too. 5. Compact add / edit dialogs. 6. Feedback and launch mails include a device hash. 7. The list editor scrolls and keeps at least one row."
   },
   "ad": {
     "enabled": "1",
