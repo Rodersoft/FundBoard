@@ -4,7 +4,7 @@
 
 Funds, stocks and overseas quotes in one table — NAV, change and position P/L at a glance. Single portable exe: no installer, no runtime, no admin rights.
 
-![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/index_1.3.1.png)
+![基事清](index.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
