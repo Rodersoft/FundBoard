@@ -13,7 +13,7 @@
     "revoked": [],
     "adPollMinutes": "30",
     "bar": "1",
-    "text": "基金净值、持仓盈亏，一屏看清。意见建议或软件问题，点底部状态栏或邮箱 rodersoft@163.com 联系。",
+    "text": "基金净值、持仓盈亏，一屏看清。估值仅供参考。",
     "textEn": "",
     "url": "",
     "bubble": "0",
@@ -55,8 +55,8 @@
   },
   "policy": {
     "freeEnabled": "1",
-    "reg": "1",
-    "priceText": "",
+    "reg": "0",
+    "priceText": "促销 69元/年，399元/永久使用",
     "priceTextEn": "",
     "contactText": "",
     "contactTextEn": ""
