@@ -4,7 +4,7 @@
 
 Funds, stocks and overseas quotes in one table — NAV, change and position P/L at a glance. Single portable exe: no installer, no runtime, no admin rights.
 
-![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/index_1.3.0.png)
+![基事清](https://gitee.com/Rodersoft/FundBoard/raw/master/index_1.3.1.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
@@ -22,7 +22,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 **官网 / Website：** [https://jishiqing-fundboard.netlify.app/](https://jishiqing-fundboard.netlify.app/)
 
-当前版本：**1.3.0**
+当前版本：**1.3.1**
 
 ## 功能
 
@@ -32,7 +32,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 * **盘中估值**：场外基金显示盘中实时估值，收盘后换成当日净值。
 
-* **三万条标的随手加**：内置基金两万多只、股票五千多只、外盘 21 项，搜代码或名称就能加；可按「全部 / 股票 / 基金·ETF / 外盘」分类筛选，列表分批加载，滚到底继续出。
+* **三万条标的随手加**：内置基金两万多只、股票五千多只、外盘 21 项，搜代码或名称就能加；同一个代码既是股票又是基金时会列出两条，光标停在哪条回车就加哪条。可按「全部 / 股票 / 基金·ETF / 外盘」分类筛选，列表分批加载，滚到底继续出。
 
 * **隐藏金额**：一键把份额、成本、市值、盈亏全变成「—」，办公室、会议室、截图分享都不露家底。
 
@@ -42,7 +42,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 * **详情与走势**：双击某只进详情，看走势和基金资料，周期可切。
 
-* **刷新与自启**：刷新间隔自己设，可设开机自启、关闭到托盘、窗口置顶，界面深浅色跟随系统。
+* **刷新与自启**：刷新间隔自己设，刷新时只更新数字、界面不闪；可设开机自启、关闭到托盘、窗口置顶，界面深浅色跟随系统。
 
 * **绿色免安装**：单个 exe，免安装、无需运行库、不要管理员权限，U 盘里也能跑。
 
@@ -64,7 +64,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 
 
-Current version: **1.3.0**
+Current version: **1.3.1**
 
 ## Features
 
