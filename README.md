@@ -22,7 +22,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 **官网 / Website：** [https://jishiqing-fundboard.netlify.app/](https://jishiqing-fundboard.netlify.app/)
 
-当前版本：**1.3.4**
+当前版本：**1.3.5**
 
 ## 功能
 
@@ -64,7 +64,7 @@ Funds, stocks and overseas quotes in one table — NAV, change and position P/L 
 
 
 
-Current version: **1.3.4**
+Current version: **1.3.5**
 
 ## Features
 
