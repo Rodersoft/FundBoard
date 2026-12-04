@@ -1,19 +1,19 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "url": "https://gitee.com/Rodersoft/FundBoard/releases/download/latest/FundBoard.exe",
     "page": "https://gitee.com/Rodersoft/FundBoard/releases",
     "force": "0",
-    "notes": "1. 打开就有新版本提示，点「立即更新」一键升级，不用自己去仓库找安装包。\n2. 详情页列表最后一行的数据不再被窗口底边切掉，整行都看得见。\n3. 行情刷新只动数字，表格边框和整块界面不再跟着闪一下。\n4. 添加自选时，同一个代码既有股票又有基金会把两条都列出来，光标停在哪条按回车就加哪条。\n5. 首次打开只弹一份用户协议；遇到杀毒软件误报，协议和帮助里都能一键加入白名单。",
-    "notesEn": "1. New-version prompt on launch with one-click update. 2. The last row in the detail list is no longer clipped. 3. Refresh only repaints the numbers, no border flicker. 4. When a code matches both a stock and a fund, both are listed and Enter adds the highlighted one. 5. Only the EULA on first run, plus a one-click Defender whitelist button in the EULA and Help."
+    "notes": "1. 窗口大小按屏幕自动适配：高分屏保持原样，1366×768 这类小屏第一次打开也不会撑出屏幕。\n2. 打开就有新版本提示，点「立即更新」一键升级，不用自己去仓库找安装包。\n3. 行情刷新只动数字，表格边框和整块界面不再跟着闪。\n4. 添加自选时，同一个代码既有股票又有基金会把两条都列出来，光标停在哪条按回车就加哪条。\n5. 详情页列表最后一行的数据不再被窗口底边切掉；首次打开只弹一份用户协议。\n6. 装机统计改为一台电脑只发一次：升级到新版本不再重复发送。",
+    "notesEn": "1. Window size adapts to the screen: unchanged on high-DPI, no longer overflows a 1366x768 display. 2. New-version prompt on launch with one-click update. 3. Refresh only repaints the numbers, no border flicker. 4. A code matching both a stock and a fund lists both; Enter adds the highlighted one. 5. Last row in the detail list is no longer clipped; only the EULA shows on first run. 6. Launch statistics now sent once per PC; upgrades no longer resend it."
   },
   "ad": {
     "enabled": "1",
     "revoked": [],
     "adPollMinutes": "30",
     "bar": "1",
-    "text": "基金净值、持仓盈亏，一屏看清。",
+    "text": "基金净值、持仓盈亏，一屏看清。意见建议或软件问题，点底部状态栏或邮箱 rodersoft@163.com 联系。",
     "textEn": "",
     "url": "",
     "bubble": "0",
@@ -55,8 +55,8 @@
   },
   "policy": {
     "freeEnabled": "1",
-    "reg": "0",
-    "priceText": "限时促销 69元/年，399元/永久使用",
+    "reg": "1",
+    "priceText": "",
     "priceTextEn": "",
     "contactText": "",
     "contactTextEn": ""
